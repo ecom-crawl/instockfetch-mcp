@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ecom-crawl/instockfetch",
+  "title": "InStockFetch",
+  "description": "Target store stock near a ZIP, prices, product details, search, reviews and stores for AI agents.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://instockfetch.com/api/mcp",
+      "headers": [
+        {
+          "name": "API-KEY",
+          "description": "Your InStockFetch API key from the InStockFetch dashboard.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ecom-crawl/instockfetch-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://instockfetch.com"
+}
