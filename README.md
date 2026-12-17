@@ -41,6 +41,16 @@ Generic client configuration (replace the placeholder through your client's secr
 
 Send exactly one credential header. The service accepts `Authorization: Bearer`, `API-KEY`, `INSTOCKFETCH-API-KEY`, or `X-API-KEY`. Keep secret-bearing config out of source control.
 
+## Gemini CLI
+
+Install the extension and enter your InStockFetch API key when Gemini CLI prompts for it.
+
+```bash
+gemini extensions install https://github.com/ecom-crawl/instockfetch-mcp
+```
+
+Gemini CLI stores the key as a sensitive extension setting. Restart Gemini CLI and use `/mcp` to check that InStockFetch is connected.
+
 ## Tools
 
 | Tool | Input | Purpose |

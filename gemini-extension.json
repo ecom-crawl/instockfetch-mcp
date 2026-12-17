@@ -1,0 +1,22 @@
+{
+  "name": "instockfetch",
+  "version": "1.0.0",
+  "description": "Read-only Target US product search, prices, reviews, and local store inventory.",
+  "mcpServers": {
+    "instockfetch": {
+      "url": "https://instockfetch.com/api/mcp",
+      "type": "http",
+      "headers": {
+        "API-KEY": "${INSTOCKFETCH_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "InStockFetch API Key",
+      "description": "Create a key in your InStockFetch dashboard.",
+      "envVar": "INSTOCKFETCH_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
