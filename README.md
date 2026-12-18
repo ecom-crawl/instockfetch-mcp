@@ -2,6 +2,8 @@
 
 # InStockFetch MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ecom-crawl-instockfetch-mcp-64665583/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ecom-crawl-instockfetch-mcp-64665583)
+
 Connect AI agents to Target product search, product details and prices, reviews, store lookup, and local store stock using the hosted InStockFetch Streamable HTTP server:
 
 ```text
